@@ -1,112 +1,381 @@
 {
-  "version": 1,
-  "bot_enabled": true,
+  "version": 2,
   "bot_name": "Gold Bot",
-  "mod_name": "GOLD VIP",
-  "developer": "GOLD VIP Developer",
-  "maintenance_message": "Gold Bot قيد التحديث المؤقت، جرب مرة أخرى لاحقاً.",
+  "mod_name": "Gold Avakin",
+  "app_version": "27.4",
+  "bot_enabled": true,
+  "official_links": {
+    "telegram": "https://t.me/goldavakin",
+    "youtube": "https://youtube.com/@goldavakin"
+  },
   "welcome": {
-    "ar": "مرحباً! أنا Gold Bot، مساعدك الذكي الخاص بمود GOLD VIP فقط. اسألني عن أي ميزة أو إعداد أو حل مشكلة في المود!",
-    "en": "Hi! I'm Gold Bot, your GOLD VIP assistant. Ask me about any feature, tab, or setting in the mod!"
+    "en": "Hey there! I'm Gold Bot, your friendly assistant for Gold Avakin. Ask me about any feature, setting, limit, or issue in the mod — I'm happy to help!",
+    "ar": "أهلاً بك! أنا Gold Bot، مساعدك الودود في مود Gold Avakin. اسألني عن أي ميزة أو إعداد أو مشكلة داخل المود، وسأساعدك بكل سرور!",
+    "fr": "Salut ! Je suis Gold Bot, ton assistant pour Gold Avakin. Pose-moi tes questions sur les fonctionnalités, réglages ou problèmes du mod !",
+    "es": "¡Hola! Soy Gold Bot, tu asistente para Gold Avakin. Pregúntame sobre cualquier función, ajuste o problema del mod.",
+    "ru": "Привет! Я Gold Bot, твой помощник по моду Gold Avakin. Спрашивай о любых функциях, настройках или проблемах!",
+    "tr": "Merhaba! Ben Gold Bot, Gold Avakin asistanınım. Moddaki tüm özellikler, ayarlar ve sorunlar hakkında bana sorabilirsin!",
+    "pt": "Olá! Eu sou o Gold Bot, seu assistente do Gold Avakin. Pergunte sobre qualquer função, ajuste ou problema do mod!",
+    "id": "Halo! Aku Gold Bot, asisten ramahmu untuk Gold Avakin. Tanyakan apa saja tentang fitur, pengaturan, atau kendala di mod!",
+    "ro": "Salut! Sunt Gold Bot, asistentul tău pentru Gold Avakin. Întreabă-mă orice despre funcții, setări sau probleme!"
   },
-  "off_topic_reply": {
-    "ar": "أنا Gold Bot، مساعد مود GOLD VIP فقط، ولا يمكنني مساعدتك إلا في كل ما يتعلق بمود GOLD VIP! 😊",
-    "en": "I'm Gold Bot, the GOLD VIP assistant. I can only help with things related to GOLD VIP! 😊"
-  },
-  "features_summary": [
-    "نظام لغات متعدد (9 لغات): الإنجليزية، العربية، الفرنسية، الإسبانية، الروسية، التركية، البرتغالية، الإندونيسية، الرومانية.",
-    "محرك ثيمات متقدم: الثيم الافتراضي، ثيم الشوكولاتة، وخلط ألوان RGB مخصص للقائمة.",
-    "سجل اللاعبين (Player Log) والعاملين المستهدفين (Targeted Workers) ومحدد الشارات (Badges Selector).",
-    "استوديو الصورة الشخصية (Profile Picture Studio): 22 شكلاً، 17 حلقة، 13 ثيماً، 7 تأثيرات جسيمات، مع تكبير وتدوير وإضاءة وحواف داكنة.",
-    "كاميرا الدرون (Drone Camera UI) للتحكم الحر في زاوية الكاميرا.",
-    "مشغل الراديو والموسيقى واليوتيوب (Radio / Party Music / YouTube) ونظام المجموعات الصوتية (Voice Group).",
-    "مدير البوتات المزدوج (Dual Alt Bot Manager).",
-    "لعبة لودو جماعية مدمجة (Multiplayer Ludo) حتى 4 لاعبين مع مؤقت دور 10 ثوانٍ ونظام لوبي وإعادة مباراة."
-  ],
-  "faq": [
+  "knowledge_summary": "Gold Avakin (v27.4) User Guide:\n- Menu Controls: Draggable floating GOLD icon snaps to left/right edge. Minimize button hides it invisibly (remember its spot and tap to bring it back). Tabs: ALL & FAV (tap star to favorite). Global limit: max 4 feature switches enabled at the same time.\n- Settings (gear icon): Check for Updates (v27.4), Themes (Default Emerald & Gold, Chocolate), RGB Color Mixer (custom background & accent with live preview), Menu Opacity (15-100), Menu Size (80-120%), Icon Opacity (20-100), Icon Size (50-150%), Reset button, Device ID copy (when Bot VIP is active).\n- Official Links: Telegram https://t.me/goldavakin | YouTube https://youtube.com/@goldavakin.\n- 1. VIP Features: Radio & Music Player (minimizable/resizable, YouTube search/URL, Trending in 20 countries, Favorites, Queue, Volume/Mute, Repeat OFF/1x/2x/3x/infinite/ALL). Music Party (inside Radio, requires room, cannot run with Voice Group; host creates party, parties list, join request accept/reject/block, kick, leave/close, synced playback). Auto Change Badge (1-10s speed, Select Badges window to pick specific owned badges; if none picked, cycles all). VIP Club & Badges (visual Bronze/Silver/Gold tier on profile, XP bar & nametag). Profile Picture Studio (experimental warning first; 22 shapes, 17 rings, 13 themes, 7 particle effects, 4 ring thicknesses, rotation 0/90/180/270, zoom 100-160%, outer glow, vignette, random, reset, select photo, upload). House Picture (pick photo auto-resized, upload, then change house pic inside the game).\n- 2. Creators: Drone Camera (free cam with joystick, Look Pad, Up/Down; speed 1-30x, joystick opacity 0-100%, smoothness 10-100%, look sensitivity 10-250%, FOV/zoom 20-120, roll/tilt -45 to +45, horizon lock, joystick size 50-150%, reset positions; top bar: Brake, Waypoint A & B + Play, Orbit Target, Drag Mode, Clean Record Mode). My Avatar Size (20-300% local scale). Hide Interface (hides HUD). Green Screen (#00FF00 pure background). Transparent UI (transparent HUD/top bar/chat).\n- 3. Player & Progression: Auto Fashion XP (auto votes, opens bonus boxes, levels Fashion XP). Auto Collect Gems (up to 3,500 gems/day, 43-min timer; MUST be enabled before Turbo XP). Turbo XP (1,800 XP/day; requires Auto Collect Gems first, auto-stops Gems when active). Magnet Room Gems (pulls 10 hidden room gems; toggle off/on in each new house). Speed Player (1-10x movement). Noclip (walk through walls/furniture/avatars). In-Shop Clock (shows busy clock icon). Single Poses Anywhere (poses/dances while sitting, height -150 to +150 cm, rotation -180 to +180, reset). Copy Player Look (copies player outfit in same room & saves to wardrobe; only owned items show to others; keep an empty avatar slot). Custom Hashtag / Custom Name / Custom Profile Username / Random Name (type, save, then update in-game).\n- 4. Chat Player: Box Players (server player list with level, XP, VIP, Moderator badge, Copy Name & Copy Level). Voice Group (cannot run with Music Party; create/join, accept/reject/block/kick, live auto-listen, draggable Mic button, max 8 voice notes, max 50s each, nothing saved on server, needs Microphone permission). Clean Public Chat (sends 7 vertical messages with cooldown).\n- 5. Play With Friends: Ludo Game (2-4 players in same room, create table, games list, accept/reject/block/kick, 10-second turn timer with auto-roll/best move, resizable board, Play Again rematch).\n- 6. Store & Inventory: Unlock All Store (visual to you only). Buy Hidden Items (rare/removed items). Hide Rooms (reveals hidden/locked rooms in Travel). Boost Store (adds 1500+ items/clothes/furniture/backgrounds). Enable Gift Button. Enable Purchase Button (makes Unavailable clickable). Unlock Clothes Colors (color wheel/tint; not all items, some visual to you only). Free Spin (open wheel panel first, spins once per click). Auto Mystery Box (opens 1-9999 boxes with +/- controls).\n- 7. Works & Orders: Requires a real work cafe (23rd Street Cafe/Sandwich, Rose Tea/Meadow/Pancakes, Club Cafe/Mulled Drink, Santa Monica/Boardwalk Snacks, Rainforest/Brazil Churrasco). Free Golden Apron (no ads). Selective/Targeted Work (serves only chosen players). Bot Limit (infinite or 1..100, 3 = 1 shift). Auto Work & Auto Order cannot run together; DO NOT open player profiles during Auto Work. Bot Account Manager (2 isolated bot slots Bot 1 & Bot 2, 5 saved accounts vault, masked email/password with eye toggle, Join My Room, Follow Me, Order Limit, Auto Order, Auto Work, Auto Gems, Convert Bucks, Quit Work, ping badge, wallet Coins/Gems/Bucks, Device ID + VIP key or trial when enabled; disabled in cloned apps).\n- 8. Building & Housing: Mod Builder (place furniture anywhere without overlap limits). Build Anywhere (enables private Build/Edit icon in public places & unowned apartments).\n- 9. Egypt & Radar: Auto Egypt Boxes (teleports & collects Scarab Boxes 1-5, Key Box, Grand Chest). Manual Selector (Box 1-5 or Big Chest). Instant Key Teleport & Next Red Box.\n- 10. Events: Wildflower Fables (auto collects flowers — English game language ONLY). Auto Strawberries (enable when visible, disable when done, repeat). Auto Fish (auto buys SPECIAL Fishing Rod, fishes, sells at market stall, loops).\n- 11. Network: Invisible Player/Ghost Mode (enable BEFORE entering a server). Fast Reconnect. Restart Game.\n- Common Rules: Many features require being inside a room/server first. Max 4 switches active at once. Voice Group & Music Party cannot run together. Auto Work & Auto Order cannot run together.",
+  "faqs": [
     {
-      "id": "who_are_you",
+      "id": "themes",
       "keywords": [
-        "من انت",
-        "مين انت",
-        "عرفني بنفسك",
-        "اسمك ايه",
-        "who are you",
-        "what are you",
-        "your name"
-      ],
-      "reply": {
-        "ar": "• أنا Gold Bot، المساعد الذكي الرسمي الخاص بمود GOLD VIP.\n• أساعدك في شرح الميزات والتبويبات وحل مشاكل المود فقط.",
-        "en": "• I'm Gold Bot, the official smart assistant for GOLD VIP.\n• I help explain mod features, tabs, and troubleshooting."
-      }
-    },
-    {
-      "id": "languages",
-      "keywords": [
-        "لغة",
-        "لغه",
-        "لغات",
-        "تغيير اللغة",
-        "عربي",
-        "english",
-        "language",
-        "arabic",
-        "translate"
-      ],
-      "reply": {
-        "ar": "• يدعم مود GOLD VIP تسع لغات (من بينها العربية والإنجليزية والفرنسية والإسبانية والتركية والروسية).\n• يمكنك تبديل اللغة مباشرة من إعدادات القائمة.",
-        "en": "• GOLD VIP supports 9 languages including English, Arabic, French, Spanish, Russian, Turkish, Portuguese, Indonesian, and Romanian.\n• Switch languages directly from the menu settings."
-      }
-    },
-    {
-      "id": "theme",
-      "keywords": [
+        "theme",
+        "themes",
+        "color",
+        "colors",
+        "rgb",
+        "mixer",
+        "appearance",
         "ثيم",
         "الوان",
         "لون",
-        "تصميم",
-        "شوكولاته",
-        "rgb",
-        "theme",
-        "color",
-        "chocolate"
+        "مظهر",
+        "شكل",
+        "خلفية",
+        "couleurs",
+        "tema",
+        "colores",
+        "тема",
+        "цвет",
+        "tema",
+        "renk",
+        "cor",
+        "warna",
+        "culoare"
       ],
-      "reply": {
-        "ar": "• لتغيير شكل القائمة افتح قسم الثيمات (Themes).\n• يمكنك الاختيار بين الثيم الافتراضي، ثيم الشوكولاتة، أو خلط لون مخصص باستخدام RGB.",
-        "en": "• Open the Themes section to customize the menu.\n• Choose between Default, Chocolate, or a custom RGB color mixer."
+      "answers": {
+        "ar": "لتغيير مظهر قائمة Gold Avakin:\n• افتح قسم الإعدادات (⚙️) ثم **الثيمات (Themes)**.\n• اختر بين الثيم الافتراضي (Emerald & Gold) أو ثيم الشوكولاتة، أو استخدم **RGB Color Mixer** لتخصيص الخلفية ولون التمييز مع معاينة مباشرة.\n• يمكنك أيضاً تعديل شفافية وحجم القائمة والأيقونة، أو الضغط على زر إعادة الضبط (↺).",
+        "en": "To customize Gold Avakin's look:\n• Open Settings (⚙️) → **Themes**.\n• Pick Default (Emerald & Gold), Chocolate, or use the **RGB Color Mixer** for custom background & accent colors with live preview.\n• You can also adjust menu/icon opacity and size, or tap Reset (↺).",
+        "fr": "Pour personnaliser l'apparence de Gold Avakin :\n• Ouvre Paramètres (⚙️) → **Thèmes**.\n• Choisis Par défaut (Émeraude & Or), Chocolat ou le **Mixeur RGB** pour personnaliser les couleurs avec aperçu en direct.",
+        "es": "Para cambiar la apariencia de Gold Avakin:\n• Abre Ajustes (⚙️) → **Temas**.\n• Elige Predeterminado, Chocolate o usa el **Mezclador RGB** con vista previa en vivo.",
+        "ru": "Чтобы изменить вид меню Gold Avakin:\n• Откройте Настройки (⚙️) → **Темы**.\n• Выберите стандартную, шоколадную или настройте свои цвета через **RGB-миксер**.",
+        "tr": "Gold Avakin görünümünü değiştirmek için:\n• Ayarlar (⚙️) → **Temalar** bölümünü aç.\n• Varsayılan, Çikolata veya canlı önizlemeli **RGB Renk Karıştırıcı** seçeneğini kullan.",
+        "pt": "Para mudar o visual do Gold Avakin:\n• Abra Configurações (⚙️) → **Temas**.\n• Escolha Padrão, Chocolate ou o **Misturador RGB** com prévia ao vivo.",
+        "id": "Untuk mengubah tampilan Gold Avakin:\n• Buka Pengaturan (⚙️) → **Tema**.\n• Pilih Default, Cokelat, atau gunakan **RGB Color Mixer** dengan pratinjau langsung.",
+        "ro": "Pentru a schimba aspectul Gold Avakin:\n• Deschide Setări (⚙️) → **Teme**.\n• Alege Implicit, Ciocolată sau **Mixerul RGB** cu previzualizare live."
       }
     },
     {
-      "id": "pfp_studio",
+      "id": "limit_4",
       "keywords": [
+        "limit",
+        "max",
+        "four",
+        "4",
+        "concurrent",
+        "same time",
+        "too many",
+        "حد",
+        "اقصى",
+        "أقصى",
+        "4",
+        "اربع",
+        "أربع",
+        "نفس الوقت",
+        "بنفس الوقت",
+        "limite",
+        "лимит",
+        "максимум",
+        "aynı anda",
+        "limite"
+      ],
+      "answers": {
+        "ar": "في **Gold Avakin** الحد الأقصى هو **4 ميزات (أزرار) مفعّلة في نفس الوقت** للحفاظ على سلاسة اللعبة وعدم حدوث تعارض أو لاق.\n• إذا أردت تشغيل ميزة جديدة، أوقف إحدى الميزات الأربع أولاً.\n• وتذكّر أيضاً: **المجموعة الصوتية** لا تعمل مع **حفلة الموسيقى**، و**العمل التلقائي** لا يعمل مع **الطلب التلقائي**.",
+        "en": "In **Gold Avakin**, you can keep up to **4 feature switches enabled at the same time** to keep the game smooth and stable.\n• Turn off one active switch before enabling another.\n• Also remember: **Voice Group** cannot run with **Music Party**, and **Auto Work** cannot run with **Auto Order**.",
+        "fr": "Dans **Gold Avakin**, tu peux activer au maximum **4 fonctionnalités en même temps**.\n• Désactive une fonction avant d'en activer une autre.\n• Note : **Groupe Vocal** ne fonctionne pas avec **Music Party**, et **Auto Work** ne fonctionne pas avec **Auto Order**.",
+        "es": "En **Gold Avakin**, puedes activar un máximo de **4 funciones al mismo tiempo**.\n• Desactiva una antes de activar otra.\n• Recuerda: **Grupo de Voz** no funciona con **Music Party**, y **Auto Work** no funciona con **Auto Order**.",
+        "ru": "В **Gold Avakin** можно включить максимум **4 функции одновременно**.\n• Отключите одну, чтобы включить другую.\n• Также: **Голосовая группа** не работает вместе с **Music Party**, а **Auto Work** — с **Auto Order**.",
+        "tr": "**Gold Avakin** içinde aynı anda en fazla **4 özellik** açık olabilir.\n• Yeni bir özellik açmadan önce birini kapat.\n• Ayrıca: **Sesli Grup** ile **Music Party** ve **Auto Work** ile **Auto Order** aynı anda çalışmaz.",
+        "pt": "No **Gold Avakin**, o limite é de **4 funções ativas ao mesmo tempo**.\n• Desative uma antes de ativar outra.\n• Lembre-se: **Grupo de Voz** não funciona com **Music Party**, e **Auto Work** não funciona com **Auto Order**.",
+        "id": "Di **Gold Avakin**, maksimal **4 fitur** dapat aktif bersamaan.\n• Matikan salah satu sebelum menyalakan yang lain.\n• Catatan: **Grup Suara** tidak bisa bersamaan dengan **Music Party**, dan **Auto Work** tidak bisa bersamaan dengan **Auto Order**.",
+        "ro": "În **Gold Avakin**, poți activa cel mult **4 funcții în același timp**.\n• Dezactivează una înainte să activezi alta.\n• Reține: **Grupul Vocal** nu merge cu **Music Party**, iar **Auto Work** nu merge cu **Auto Order**."
+      }
+    },
+    {
+      "id": "gems_xp",
+      "keywords": [
+        "gems",
+        "turbo",
+        "xp",
+        "3500",
+        "1800",
+        "جواهر",
+        "جوهرة",
+        "تيربو",
+        "اكس بي",
+        "اكسبي",
+        "ليفل",
+        "لفل",
+        "gemmes",
+        "gemas",
+        "гемы",
+        "опыт",
+        "elmas",
+        "permata",
+        "diamante"
+      ],
+      "answers": {
+        "ar": "طريقة استخدام **جمع الجواهر** و**تيربو XP** في Gold Avakin:\n• **Auto Collect Gems:** يجمع حتى **3,500 جوهرة/يوم** (مؤقت 43 دقيقة).\n• **Turbo XP:** يمنح **1,800 XP/يوم**، ولكن **يجب تشغيل Auto Collect Gems أولاً** قبل تفعيل Turbo XP (وسيتوقف جمع الجواهر تلقائياً عند تشغيل Turbo XP).\n• لجمع جواهر الغرفة الـ 10: استخدم **Magnet Room Gems** وأطفئه ثم شغّله عند دخول منزل جديد.",
+        "en": "How **Auto Collect Gems** & **Turbo XP** work in Gold Avakin:\n• **Auto Collect Gems:** up to **3,500 gems/day** (43-min timer).\n• **Turbo XP:** gives **1,800 XP/day** — **enable Auto Collect Gems FIRST** (it auto-stops Gems once Turbo XP starts).\n• For the 10 hidden house gems, use **Magnet Room Gems** (toggle off/on when switching houses).",
+        "fr": "• **Auto Collect Gems** : jusqu'à **3 500 gemmes/jour** (43 min).\n• **Turbo XP** : **1 800 XP/jour** — active d'abord **Auto Collect Gems**.\n• Pour les 10 gemmes de la maison, utilise **Magnet Room Gems**.",
+        "es": "• **Auto Collect Gems**: hasta **3.500 gemas/día** (43 min).\n• **Turbo XP**: **1.800 XP/día** — activa **Auto Collect Gems** primero.\n• Para las 10 gemas ocultas de la casa, usa **Magnet Room Gems**.",
+        "ru": "• **Auto Collect Gems**: до **3 500 гемов/день** (таймер 43 мин).\n• **Turbo XP**: **1 800 XP/день** — сначала включите **Auto Collect Gems**.\n• Для 10 гемов в доме используйте **Magnet Room Gems**.",
+        "tr": "• **Auto Collect Gems**: günde **3.500 elmasa** kadar (43 dk).\n• **Turbo XP**: günde **1.800 XP** — önce **Auto Collect Gems** aç.\n• Evdeki 10 elmas için **Magnet Room Gems** kullan.",
+        "pt": "• **Auto Collect Gems**: até **3.500 gemas/dia** (43 min).\n• **Turbo XP**: **1.800 XP/dia** — ative **Auto Collect Gems** primeiro.\n• Para as 10 gemas da casa, use **Magnet Room Gems**.",
+        "id": "• **Auto Collect Gems**: hingga **3.500 permata/hari** (timer 43 menit).\n• **Turbo XP**: **1.800 XP/hari** — aktifkan **Auto Collect Gems** terlebih dahulu.\n• Untuk 10 permata rumah, gunakan **Magnet Room Gems**.",
+        "ro": "• **Auto Collect Gems**: până la **3.500 diamante/zi** (43 min).\n• **Turbo XP**: **1.800 XP/zi** — activează mai întâi **Auto Collect Gems**.\n• Pentru cele 10 diamante din casă, folosește **Magnet Room Gems**."
+      }
+    },
+    {
+      "id": "profile_studio",
+      "keywords": [
+        "profile",
+        "studio",
+        "avatar pic",
+        "picture",
+        "photo",
+        "ring",
+        "shape",
         "صورة",
         "بروفايل",
         "استوديو",
         "اطار",
-        "افاتار",
-        "pfp",
-        "profile picture",
-        "studio",
-        "frame"
+        "إطار",
+        "شكل",
+        "خاتم",
+        "photo de profil",
+        "foto de perfil",
+        "аватар",
+        "профиль",
+        "profil resmi",
+        "foto profil"
       ],
-      "reply": {
-        "ar": "• يضم استوديو الصورة الشخصية في GOLD VIP:\n• 22 شكلاً و 17 إطاراً و 13 ثيماً و 7 تأثيرات جسيمات.\n• مع تحكم كامل في التكبير والتدوير والـ Glow والـ Vignette.",
-        "en": "• GOLD VIP Profile Picture Studio includes:\n• 22 shapes, 17 rings, 13 themes, and 7 particle effects.\n• Supports zoom, rotation, glow, and vignette controls."
+      "answers": {
+        "ar": "في **استوديو صورة البروفايل (Profile Picture Studio)** داخل قسم VIP:\n• تظهر رسالة تنبيه تجريبية أولاً.\n• يتوفر **22 شكلاً**، **17 إطاراً (Ring)**، **13 ثيماً**، و**7 تأثيرات جزيئات**.\n• يمكنك التحكم بسمك الإطار (4 مستويات)، التدوير (0°/90°/180°/270°)، التكبير (100–160%)، التوهج الخارجي، والظلال، أو استخدام العشوائي (🎲) ثم اختيار الصورة ورفعها.\n• لصورة المنزل (**House Picture**): اختر الصورة وارفعها ثم غيّر صورة البيت من داخل اللعبة لتُطبَّق.",
+        "en": "**Profile Picture Studio** (inside VIP Features) includes:\n• **22 shapes**, **17 rings**, **13 themes**, and **7 particle effects**.\n• Customize ring thickness (4 levels), rotation (0/90/180/270°), zoom (100–160%), outer glow, vignette, Random (🎲), and Reset (↺), then pick your photo and upload.\n• For **House Picture**: pick & upload the photo, then update your house picture inside the game.",
+        "fr": "Le **Studio Photo de Profil** (VIP) offre **22 formes**, **17 anneaux**, **13 thèmes** et **7 effets de particules**, avec zoom (100–160%), rotation et lueur externe.",
+        "es": "El **Estudio de Foto de Perfil** (VIP) incluye **22 formas**, **17 anillos**, **13 temas** y **7 efectos de partículas**, con zoom (100–160%), rotación y brillo.",
+        "ru": "**Студия фото профиля** (VIP): **22 формы**, **17 колец**, **13 тем** и **7 эффектов частиц**, поворот, зум (100–160%) и свечение.",
+        "tr": "**Profil Resmi Stüdyosu** (VIP): **22 şekil**, **17 halka**, **13 tema** ve **7 parçacık efekti** sunar; zoom (%100–160), döndürme ve parlaklık ayarı vardır.",
+        "pt": "O **Estúdio de Foto de Perfil** (VIP) tem **22 formas**, **17 anéis**, **13 temas** e **7 efeitos**, com zoom (100–160%), rotação e brilho.",
+        "id": "**Profile Picture Studio** (VIP) menyediakan **22 bentuk**, **17 ring**, **13 tema**, dan **7 efek partikel**, plus zoom (100–160%) dan rotasi.",
+        "ro": "**Studioul Foto Profil** (VIP) include **22 forme**, **17 inele**, **13 teme** și **7 efecte**, cu zoom (100–160%), rotație și strălucire."
+      }
+    },
+    {
+      "id": "voice_group",
+      "keywords": [
+        "voice",
+        "mic",
+        "microphone",
+        "note",
+        "audio",
+        "صوت",
+        "صوتية",
+        "مايك",
+        "فويس",
+        "تسجيل",
+        "مجموعة صوتية",
+        "vocal",
+        "voz",
+        "голос",
+        "микрофон",
+        "sesli",
+        "suara",
+        "voce"
+      ],
+      "answers": {
+        "ar": "ميزة **المجموعة الصوتية (Voice Group)** داخل قسم Chat Player:\n• تحتاج **إذن الميكروفون** ووجودك داخل غرفة، ولا يمكن تشغيلها مع **Music Party**.\n• الحد الأقصى: **8 رسائل صوتية** ومدة كل رسالة حتى **50 ثانية** (لا تُحفظ على السيرفر وتُمسح عند إغلاق المجموعة).\n• تشمل زر مايك عائم، الاستماع التلقائي المباشر، القبول/الرفض/الحظر/الطرد.",
+        "en": "**Voice Group** (Chat Player section):\n• Requires **Microphone permission** and being inside a room. Cannot run alongside **Music Party**.\n• Limits: up to **8 voice notes**, max **50 seconds** each (nothing is stored on the server; cleared when closed).\n• Includes floating draggable Mic button, Live Auto-Listen, and Accept/Reject/Block/Kick controls.",
+        "fr": "**Groupe Vocal** : nécessite l'autorisation micro et une salle (pas avec Music Party). Max **8 notes vocales** de **50 secondes** chacune.",
+        "es": "**Grupo de Voz**: requiere permiso de micrófono y estar en una sala (no junto a Music Party). Máx. **8 notas** de **50 segundos**.",
+        "ru": "**Голосовая группа**: нужно разрешение на микрофон и вход в комнату (не работает с Music Party). Макс. **8 голосовых** по **50 сек**.",
+        "tr": "**Sesli Grup**: mikrofon izni ve oda gerekir (Music Party ile çalışmaz). Maks. **8 sesli not**, her biri en fazla **50 saniye**.",
+        "pt": "**Grupo de Voz**: requer microfone e estar em uma sala (não funciona com Music Party). Máx. **8 áudios** de **50 segundos**.",
+        "id": "**Grup Suara**: butuh izin mikrofon dan berada di ruangan (tidak bisa bersama Music Party). Maks. **8 pesan suara**, masing-masing **50 detik**.",
+        "ro": "**Grup Vocal**: necesită permisiune microfon și o cameră (nu merge cu Music Party). Max **8 mesaje vocale** a câte **50 secunde**."
+      }
+    },
+    {
+      "id": "work_cafe",
+      "keywords": [
+        "work",
+        "order",
+        "cafe",
+        "apron",
+        "golden apron",
+        "bucks",
+        "شغل",
+        "عمل",
+        "طلب",
+        "طلبات",
+        "مريول",
+        "مريلة",
+        "كافيه",
+        "كافية",
+        "مقهى",
+        "بوت",
+        "travail",
+        "trabajo",
+        "работа",
+        "çalışma",
+        "trabalho",
+        "kerja",
+        "muncă"
+      ],
+      "answers": {
+        "ar": "ميزات **العمل والطلبات (Works & Orders)** تعمل داخل مقهى عمل حقيقي فقط:\n• المقاهي المدعومة: **23rd Street Cafe**، **Rose Tea/Meadow**، **Club Cafe**، **Santa Monica**، و**Rainforest**.\n• **Free Golden Apron:** مريول ذهبي بدون إعلانات.\n• **Selective Work:** يخدم لاعبين محددين فقط.\n• **Bot Limit:** غير محدود (`∞`) أو من 1 إلى 100 (3 = شفت واحد).\n• **تنبيه:** لا تشغّل **Auto Work** مع **Auto Order**، ولا تفتح بروفايل أي لاعب أثناء Auto Work.",
+        "en": "**Works & Orders** require a real work cafe (23rd Street Cafe, Rose Tea/Meadow, Club Cafe, Santa Monica, or Rainforest):\n• **Free Golden Apron:** instant apron without ads.\n• **Selective Work:** serves only chosen players.\n• **Bot Limit:** `∞` or 1–100 (3 = 1 shift).\n• **Warning:** Never run **Auto Work** and **Auto Order** together, and avoid opening player profiles while Auto Work is active.",
+        "fr": "**Works & Orders** nécessite un vrai café (23rd Street, Rose Tea, Club Cafe, Santa Monica, Rainforest). Ne lance pas **Auto Work** et **Auto Order** ensemble et n'ouvre pas les profils pendant Auto Work.",
+        "es": "**Works & Orders** requiere un café real (23rd Street, Rose Tea, Club Cafe, Santa Monica, Rainforest). No actives **Auto Work** y **Auto Order** juntos.",
+        "ru": "**Работа и заказы** работают только в реальных кафе (23rd Street, Rose Tea, Club Cafe, Santa Monica, Rainforest). Не включайте **Auto Work** и **Auto Order** одновременно.",
+        "tr": "**Works & Orders** gerçek bir iş kafesinde çalışır (23rd Street, Rose Tea, Club Cafe, Santa Monica, Rainforest). **Auto Work** ve **Auto Order** aynı anda açılmaz.",
+        "pt": "**Works & Orders** precisa de um café real (23rd Street, Rose Tea, Club Cafe, Santa Monica, Rainforest). Não ative **Auto Work** e **Auto Order** juntos.",
+        "id": "**Works & Orders** butuh kafe kerja asli (23rd Street, Rose Tea, Club Cafe, Santa Monica, Rainforest). Jangan aktifkan **Auto Work** dan **Auto Order** bersamaan.",
+        "ro": "**Works & Orders** necesită o cafenea reală (23rd Street, Rose Tea, Club Cafe, Santa Monica, Rainforest). Nu porni **Auto Work** și **Auto Order** împreună."
+      }
+    },
+    {
+      "id": "events_wildflower",
+      "keywords": [
+        "event",
+        "wildflower",
+        "flower",
+        "strawberry",
+        "strawberries",
+        "fish",
+        "fishing",
+        "حدث",
+        "ايفنت",
+        "ورد",
+        "زهور",
+        "فراولة",
+        "فراوله",
+        "صيد",
+        "سمك",
+        "fleur",
+        "fresa",
+        "рыбалка",
+        "çiçek",
+        "balık",
+        "ikan",
+        "floare"
+      ],
+      "answers": {
+        "ar": "قسم **الأحداث (Events)** في Gold Avakin:\n• **Wildflower Fables:** يجمع الزهور تلقائياً (**يجب أن تكون لغة اللعبة الإنجليزية فقط!**).\n• **Auto Strawberries:** يجمع الفراولة تلقائياً (فعّله عند ظهورها، أوقفه عند الانتهاء، ثم كرّر).\n• **Auto Fish:** يشتري صنارة SPECIAL تلقائياً، يصطاد، يبيع السمك في الكشك، ويكرر العملية.",
+        "en": "**Events** section in Gold Avakin:\n• **Wildflower Fables:** auto-collects flowers (**English game language ONLY!**).\n• **Auto Strawberries:** enable when visible, disable when done, repeat.\n• **Auto Fish:** auto-buys SPECIAL Fishing Rod, fishes, sells catch at the market stall, and loops.",
+        "fr": "**Événements** : **Wildflower Fables** (langue du jeu en **anglais** uniquement !), **Auto Strawberries**, et **Auto Fish**.",
+        "es": "**Eventos**: **Wildflower Fables** (**solo juego en inglés**), **Auto Strawberries** y **Auto Fish**.",
+        "ru": "**События**: **Wildflower Fables** (**только английский язык игры!**), **Auto Strawberries** и **Auto Fish**.",
+        "tr": "**Etkinlikler**: **Wildflower Fables** (**yalnızca İngilizce oyun dili!**), **Auto Strawberries** ve **Auto Fish**.",
+        "pt": "**Eventos**: **Wildflower Fables** (**apenas idioma inglês no jogo!**), **Auto Strawberries** e **Auto Fish**.",
+        "id": "**Event**: **Wildflower Fables** (**khusus bahasa game Inggris!**), **Auto Strawberries**, dan **Auto Fish**.",
+        "ro": "**Evenimente**: **Wildflower Fables** (**doar cu jocul în engleză!**), **Auto Strawberries** și **Auto Fish**."
+      }
+    },
+    {
+      "id": "invisible_ghost",
+      "keywords": [
+        "invisible",
+        "ghost",
+        "hidden",
+        "hide me",
+        "مخفي",
+        "اختفاء",
+        "شبح",
+        "اخفاء",
+        "لا يراني",
+        "مايشوفوني",
+        "invisible",
+        "невидимка",
+        "görünmez",
+        "invisível",
+        "tak terlihat",
+        "invizibil"
+      ],
+      "answers": {
+        "ar": "لاستخدام **اللاعب المخفي (Invisible Player / Ghost Mode)** في قسم Network:\n• **مهم جداً:** فعّل الميزة **قبل الدخول إلى السيرفر/الغرفة** حتى لا يراك اللاعبون الآخرون.",
+        "en": "For **Invisible Player (Ghost Mode)** in Network:\n• **Important:** Enable it **BEFORE entering a server/room** so other players can't see you.",
+        "fr": "Pour **Invisible Player (Ghost Mode)** : active-le **AVANT d'entrer dans une salle/serveur**.",
+        "es": "Para **Invisible Player (Ghost Mode)**: actívalo **ANTES de entrar a una sala/servidor**.",
+        "ru": "Для **Invisible Player (Ghost Mode)**: включите его **ДО входа на сервер/в комнату**.",
+        "tr": "**Invisible Player (Ghost Mode)** için: odaya/sunucuya **girmeden ÖNCE** etkinleştir.",
+        "pt": "Para **Invisible Player (Ghost Mode)**: ative **ANTES de entrar na sala/servidor**.",
+        "id": "Untuk **Invisible Player (Ghost Mode)**: aktifkan **SEBELUM masuk ke ruangan/server**.",
+        "ro": "Pentru **Invisible Player (Ghost Mode)**: activează-l **ÎNAINTE de a intra în cameră/server**."
       }
     },
     {
       "id": "ludo",
       "keywords": [
-        "لودو",
-        "لعب",
-        "لعبة لودو",
         "ludo",
+        "dice",
+        "board",
         "game",
-        "lobby"
+        "friends",
+        "لودو",
+        "نرد",
+        "لعبة",
+        "العاب",
+        "العب",
+        "أصدقاء",
+        "اصدقاء",
+        "игра",
+        "juego",
+        "oyun",
+        "jogo"
       ],
-      "reply": {
-        "ar": "• تتضمن القائمة لعبة Ludo جماعية مدمجة حتى 4 لاعبين.\n• تحتوي على غرف لعب (Lobby)، مؤقت دور 10 ثوانٍ، وإمكانية إعادة المباراة.",
-        "en": "• The menu includes a built-in multiplayer Ludo game for up to 4 players.\n• Features lobbies, a 10-second turn timer, and rematch support."
+      "answers": {
+        "ar": "لعبة **Ludo** داخل قسم **Play With Friends (🎮)**:\n• لعبة مباشرة متعددة اللاعبين داخل نفس الغرفة (**2 إلى 4 لاعبين**).\n• أنشئ طاولة أو انضم عبر قائمة الألعاب، مع أدوات قبول/رفض/حظر/طرد.\n• مؤقت الدور **10 ثوانٍ** (يرمي النرد ويختار أفضل حركة تلقائياً عند انتهاء الوقت)، مع لوحة قابلة لتغيير الحجم وزر إعادة اللعب.",
+        "en": "**Ludo Game** (Play With Friends 🎮):\n• Live multiplayer in the same room (**2–4 players**).\n• Create a table or join from Games List with Accept/Reject/Block/Kick controls.\n• **10-second turn timer** (auto-rolls/plays best move on timeout), resizable board, and Play Again rematch.",
+        "fr": "**Ludo** (2–4 joueurs dans la même salle) avec minuterie de **10 secondes**, contrôle de la table et revanche.",
+        "es": "**Ludo** (2–4 jugadores en la misma sala) con temporizador de **10 segundos** y revancha.",
+        "ru": "**Ludo** (2–4 игрока в одной комнате), таймер хода **10 секунд**, управление участниками и реванш.",
+        "tr": "**Ludo** (aynı odada 2–4 oyuncu), **10 saniye** tur süresi ve rövanş seçeneği.",
+        "pt": "**Ludo** (2–4 jogadores na mesma sala), temporizador de **10 segundos** e revanche.",
+        "id": "**Ludo** (2–4 pemain di ruangan yang sama), timer giliran **10 detik**, dan main ulang.",
+        "ro": "**Ludo** (2–4 jucători în aceeași cameră), cronometru de **10 secunde** și revanșă."
+      }
+    },
+    {
+      "id": "update_links",
+      "keywords": [
+        "update",
+        "version",
+        "telegram",
+        "youtube",
+        "channel",
+        "link",
+        "تحديث",
+        "اصدار",
+        "إصدار",
+        "تلجرام",
+        "تيليجرام",
+        "يوتيوب",
+        "قناة",
+        "رابط",
+        "обновление",
+        "actualización",
+        "güncelleme",
+        "atualização",
+        "pembaruan",
+        "actualizare"
+      ],
+      "answers": {
+        "ar": "الإصدار الحالي من **Gold Avakin** هو **27.4**.\n• للتحقق من وجود تحديث: افتح الإعدادات (⚙️) ← **Check for Updates**.\n• الروابط الرسمية:\n  - تيليجرام: https://t.me/goldavakin\n  - يوتيوب: https://youtube.com/@goldavakin",
+        "en": "The current **Gold Avakin** version is **27.4**.\n• Check updates in Settings (⚙️) → **Check for Updates**.\n• Official links:\n  - Telegram: https://t.me/goldavakin\n  - YouTube: https://youtube.com/@goldavakin",
+        "fr": "Version actuelle de **Gold Avakin** : **27.4**.\n• Telegram : https://t.me/goldavakin\n• YouTube : https://youtube.com/@goldavakin",
+        "es": "Versión actual de **Gold Avakin**: **27.4**.\n• Telegram: https://t.me/goldavakin\n• YouTube: https://youtube.com/@goldavakin",
+        "ru": "Текущая версия **Gold Avakin**: **27.4**.\n• Telegram: https://t.me/goldavakin\n• YouTube: https://youtube.com/@goldavakin",
+        "tr": "Güncel **Gold Avakin** sürümü: **27.4**.\n• Telegram: https://t.me/goldavakin\n• YouTube: https://youtube.com/@goldavakin",
+        "pt": "Versão atual do **Gold Avakin**: **27.4**.\n• Telegram: https://t.me/goldavakin\n• YouTube: https://youtube.com/@goldavakin",
+        "id": "Versi **Gold Avakin** saat ini: **27.4**.\n• Telegram: https://t.me/goldavakin\n• YouTube: https://youtube.com/@goldavakin",
+        "ro": "Versiunea curentă **Gold Avakin**: **27.4**.\n• Telegram: https://t.me/goldavakin\n• YouTube: https://youtube.com/@goldavakin"
       }
     }
   ]
