@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "bot_enabled": true,
+  "bot_name": "Gold Bot",
+  "mod_name": "GOLD VIP",
+  "developer": "GOLD VIP Developer",
+  "maintenance_message": "Gold Bot قيد التحديث المؤقت، جرب مرة أخرى لاحقاً.",
+  "welcome": {
+    "ar": "مرحباً! أنا Gold Bot، مساعدك الذكي الخاص بمود GOLD VIP فقط. اسألني عن أي ميزة أو إعداد أو حل مشكلة في المود!",
+    "en": "Hi! I'm Gold Bot, your GOLD VIP assistant. Ask me about any feature, tab, or setting in the mod!"
+  },
+  "off_topic_reply": {
+    "ar": "أنا Gold Bot، مساعد مود GOLD VIP فقط، ولا يمكنني مساعدتك إلا في كل ما يتعلق بمود GOLD VIP! 😊",
+    "en": "I'm Gold Bot, the GOLD VIP assistant. I can only help with things related to GOLD VIP! 😊"
+  },
+  "features_summary": [
+    "نظام لغات متعدد (9 لغات): الإنجليزية، العربية، الفرنسية، الإسبانية، الروسية، التركية، البرتغالية، الإندونيسية، الرومانية.",
+    "محرك ثيمات متقدم: الثيم الافتراضي، ثيم الشوكولاتة، وخلط ألوان RGB مخصص للقائمة.",
+    "سجل اللاعبين (Player Log) والعاملين المستهدفين (Targeted Workers) ومحدد الشارات (Badges Selector).",
+    "استوديو الصورة الشخصية (Profile Picture Studio): 22 شكلاً، 17 حلقة، 13 ثيماً، 7 تأثيرات جسيمات، مع تكبير وتدوير وإضاءة وحواف داكنة.",
+    "كاميرا الدرون (Drone Camera UI) للتحكم الحر في زاوية الكاميرا.",
+    "مشغل الراديو والموسيقى واليوتيوب (Radio / Party Music / YouTube) ونظام المجموعات الصوتية (Voice Group).",
+    "مدير البوتات المزدوج (Dual Alt Bot Manager).",
+    "لعبة لودو جماعية مدمجة (Multiplayer Ludo) حتى 4 لاعبين مع مؤقت دور 10 ثوانٍ ونظام لوبي وإعادة مباراة."
+  ],
+  "faq": [
+    {
+      "id": "who_are_you",
+      "keywords": [
+        "من انت",
+        "مين انت",
+        "عرفني بنفسك",
+        "اسمك ايه",
+        "who are you",
+        "what are you",
+        "your name"
+      ],
+      "reply": {
+        "ar": "• أنا Gold Bot، المساعد الذكي الرسمي الخاص بمود GOLD VIP.\n• أساعدك في شرح الميزات والتبويبات وحل مشاكل المود فقط.",
+        "en": "• I'm Gold Bot, the official smart assistant for GOLD VIP.\n• I help explain mod features, tabs, and troubleshooting."
+      }
+    },
+    {
+      "id": "languages",
+      "keywords": [
+        "لغة",
+        "لغه",
+        "لغات",
+        "تغيير اللغة",
+        "عربي",
+        "english",
+        "language",
+        "arabic",
+        "translate"
+      ],
+      "reply": {
+        "ar": "• يدعم مود GOLD VIP تسع لغات (من بينها العربية والإنجليزية والفرنسية والإسبانية والتركية والروسية).\n• يمكنك تبديل اللغة مباشرة من إعدادات القائمة.",
+        "en": "• GOLD VIP supports 9 languages including English, Arabic, French, Spanish, Russian, Turkish, Portuguese, Indonesian, and Romanian.\n• Switch languages directly from the menu settings."
+      }
+    },
+    {
+      "id": "theme",
+      "keywords": [
+        "ثيم",
+        "الوان",
+        "لون",
+        "تصميم",
+        "شوكولاته",
+        "rgb",
+        "theme",
+        "color",
+        "chocolate"
+      ],
+      "reply": {
+        "ar": "• لتغيير شكل القائمة افتح قسم الثيمات (Themes).\n• يمكنك الاختيار بين الثيم الافتراضي، ثيم الشوكولاتة، أو خلط لون مخصص باستخدام RGB.",
+        "en": "• Open the Themes section to customize the menu.\n• Choose between Default, Chocolate, or a custom RGB color mixer."
+      }
+    },
+    {
+      "id": "pfp_studio",
+      "keywords": [
+        "صورة",
+        "بروفايل",
+        "استوديو",
+        "اطار",
+        "افاتار",
+        "pfp",
+        "profile picture",
+        "studio",
+        "frame"
+      ],
+      "reply": {
+        "ar": "• يضم استوديو الصورة الشخصية في GOLD VIP:\n• 22 شكلاً و 17 إطاراً و 13 ثيماً و 7 تأثيرات جسيمات.\n• مع تحكم كامل في التكبير والتدوير والـ Glow والـ Vignette.",
+        "en": "• GOLD VIP Profile Picture Studio includes:\n• 22 shapes, 17 rings, 13 themes, and 7 particle effects.\n• Supports zoom, rotation, glow, and vignette controls."
+      }
+    },
+    {
+      "id": "ludo",
+      "keywords": [
+        "لودو",
+        "لعب",
+        "لعبة لودو",
+        "ludo",
+        "game",
+        "lobby"
+      ],
+      "reply": {
+        "ar": "• تتضمن القائمة لعبة Ludo جماعية مدمجة حتى 4 لاعبين.\n• تحتوي على غرف لعب (Lobby)، مؤقت دور 10 ثوانٍ، وإمكانية إعادة المباراة.",
+        "en": "• The menu includes a built-in multiplayer Ludo game for up to 4 players.\n• Features lobbies, a 10-second turn timer, and rematch support."
+      }
+    }
+  ]
+}
